@@ -1,0 +1,12 @@
+C:\C# TESTS\ShopingList\ShopingList\obj\Debug\ShopingList.csproj.AssemblyReference.cache
+C:\C# TESTS\ShopingList\ShopingList\obj\Debug\ShopingList.frmAddToList.resources
+C:\C# TESTS\ShopingList\ShopingList\obj\Debug\ShopingList.Properties.Resources.resources
+C:\C# TESTS\ShopingList\ShopingList\obj\Debug\ShopingList.csproj.GenerateResource.cache
+C:\C# TESTS\ShopingList\ShopingList\obj\Debug\ShopingList.csproj.CoreCompileInputs.cache
+C:\C# TESTS\ShopingList\ShopingList\bin\Debug\ShopingList.exe.config
+C:\C# TESTS\ShopingList\ShopingList\bin\Debug\ShopingList.exe
+C:\C# TESTS\ShopingList\ShopingList\bin\Debug\ShopingList.pdb
+C:\C# TESTS\ShopingList\ShopingList\obj\Debug\ShopingList.exe
+C:\C# TESTS\ShopingList\ShopingList\obj\Debug\ShopingList.pdb
+C:\C# TESTS\ShopingList\ShopingList\obj\Debug\ShopingList.exe.config
+C:\C# TESTS\ShopingList\ShopingList\obj\Debug\ShopingList.billForm.resources
